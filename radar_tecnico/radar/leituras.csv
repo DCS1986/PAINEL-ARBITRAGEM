@@ -1,15 +1,15 @@
 ativo;data_leitura;gerado_em;preco;tendencia;vies;local;vol;hv_pct;atr;mme21;sup_low;sup_high;res_low;res_high;evento;evento_dias;mercado;sinais;plano_opcoes
-PETR4;2026-12-21;2026-12-21 23:45;41.57;Baixa;baixa;na resistência;média;0.694;4.136;41.62;32.91;32.91;36.45;47.3;;;Baixa;;Compra de put ATM ou ITM (Δ ≥ 60).
-VALE3;2026-12-21;2026-12-21 23:45;55.75;Baixa forte;baixa;no suporte;alta;0.746;5.365;57.36;54.61;54.61;58.99;59.42;;;Baixa;;Esperar a perda do suporte ou um sinal de reversão.
-BPAC11;2026-12-21;2026-12-21 23:45;55.2;Baixa;baixa;na resistência;alta;0.802;5.934;55.37;0.0;0.0;48.73;65.5;;;Baixa;Fundo duplo em formação;Venda de call com strike acima de R$ 65,50 (vol alta paga bem).
-BBAS3;2026-12-21;2026-12-21 23:45;14.93;Baixa;baixa;no suporte;alta;0.865;1.751;15.64;14.02;14.77;16.08;16.08;;;Baixa;Fundo duplo em formação;Esperar a perda do suporte ou um sinal de reversão.
-BBSE3;2026-12-21;2026-12-21 23:45;36.0;Baixa;baixa;na resistência;média;0.623;3.364;36.17;0.0;0.0;33.02;44.34;;;Baixa;;Compra de put ATM ou ITM (Δ ≥ 60).
-B3SA3;2026-12-21;2026-12-21 23:45;15.4;Baixa;baixa;na resistência;alta;0.825;1.699;15.38;11.83;11.83;13.07;18.63;;;Baixa;;Venda de call com strike acima de R$ 18,63 (vol alta paga bem).
-KLBN11;2026-12-21;2026-12-21 23:45;13.81;Baixa forte;baixa;no meio do caminho;alta;0.774;1.397;15.06;0.0;0.0;16.1;19.81;;;Baixa;;Vol alta: venda do lado da tendência, longe do preço.
-BRAP4;2026-12-21;2026-12-21 23:45;15.09;Baixa forte;baixa;na resistência;média;0.651;1.499;15.99;0.0;0.0;15.7;15.7;;;Baixa;;Compra de put ATM ou ITM (Δ ≥ 60).
-SUZB3;2026-12-21;2026-12-21 23:45;47.87;Alta;alta;no suporte;média;0.599;4.873;50.27;39.17;53.54;56.49;56.49;;;Baixa;;"Compra de call ATM ou ITM (Δ ≥ 60); evite call barata de Δ baixo."
-PSSA3;2026-12-21;2026-12-21 23:45;40.22;Baixa forte;baixa;na resistência;média;0.524;3.939;42.1;0.0;0.0;41.35;42.36;;;Baixa;;Compra de put ATM ou ITM (Δ ≥ 60).
-ITUB4;2026-12-21;2026-12-21 23:45;39.17;Baixa;baixa;na resistência;alta;0.825;3.67;39.63;0.0;0.0;37.35;44.8;;;Baixa;;Venda de call com strike acima de R$ 44,80 (vol alta paga bem).
-BBDC4;2026-12-21;2026-12-21 23:45;14.2;Baixa;baixa;no suporte;alta;0.802;1.491;14.34;13.44;13.58;14.84;15.68;;;Baixa;;Esperar a perda do suporte ou um sinal de reversão.
-AXIA3;2026-12-21;2026-12-21 23:45;49.97;Baixa;baixa;na resistência;média;0.44;4.716;48.47;0.0;0.0;45.22;58.0;;;Baixa;;Compra de put ATM ou ITM (Δ ≥ 60).
-PRIO3;2026-12-21;2026-12-21 23:45;55.85;Baixa forte;baixa;na resistência;média;0.639;5.853;58.4;38.1;40.19;48.67;66.25;;;Baixa;;Compra de put ATM ou ITM (Δ ≥ 60).
+PETR4;2026-12-22;2026-12-22 14:46;40.59;Baixa;baixa;no suporte;alta;0.71;1.283;41.53;39.57;39.57;40.41;40.97;;;Baixa;Repique na tendência de baixa;Esperar a perda do suporte ou um sinal de reversão.
+VALE3;2026-12-22;2026-12-22 14:46;54.44;Baixa;baixa;na resistência;média;0.579;1.534;57.09;;;54.61;54.61;;;Baixa;Repique na tendência de baixa;Compra de put ATM ou ITM (Δ ≥ 60).
+BPAC11;2026-12-22;2026-12-22 14:46;53.99;Baixa;baixa;perdendo suporte;alta;0.802;2.118;55.24;50.99;53.17;54.54;59.1;;;Baixa;Perda de suporte | Repique na tendência de baixa;Venda de call com strike acima de R$ 59,10 (vol alta paga bem).
+BBAS3;2026-12-22;2026-12-22 14:46;14.51;Baixa;baixa;no suporte;alta;0.873;0.689;15.54;14.02;14.02;14.77;14.77;;;Baixa;Repique na tendência de baixa;Esperar a perda do suporte ou um sinal de reversão.
+BBSE3;2026-12-22;2026-12-22 14:46;35.88;Baixa;baixa;no suporte;média;0.619;0.825;36.14;34.46;36.51;37.33;37.33;;;Baixa;;Esperar a perda do suporte ou um sinal de reversão.
+B3SA3;2026-12-22;2026-12-22 14:46;15.03;Baixa;baixa;no suporte;alta;0.841;0.625;15.35;13.84;15.14;15.65;16.81;;;Baixa;Repique na tendência de baixa | Cruzamento de baixa 50/200;Esperar a perda do suporte ou um sinal de reversão.
+KLBN11;2026-12-22;2026-12-22 14:46;13.63;Baixa forte;baixa;no suporte;alta;0.75;0.417;14.93;13.48;13.48;16.1;16.1;;;Baixa;Esticado no suporte;Esperar a perda do suporte ou um sinal de reversão.
+BRAP4;2026-12-22;2026-12-22 14:46;14.73;Baixa forte;baixa;no suporte;média;0.425;0.458;15.88;14.67;14.67;15.7;15.7;;;Baixa;Esticado no suporte;Esperar a perda do suporte ou um sinal de reversão.
+SUZB3;2026-12-22;2026-12-22 14:46;47.42;Lateral;neutro;no suporte;média;0.52;1.491;50.01;46.36;46.36;48.1;49.57;;;Baixa;;Vol alta: venda de put abaixo de R$ 46,36. Vol baixa: compra de call ATM com alvo na resistência.
+PSSA3;2026-12-22;2026-12-22 14:46;40.13;Baixa forte;baixa;no suporte;média;0.417;1.088;41.92;39.8;39.8;41.35;41.35;;;Baixa;;Esperar a perda do suporte ou um sinal de reversão.
+ITUB4;2026-12-22;2026-12-22 14:46;38.54;Baixa;baixa;na resistência;alta;0.837;0.976;39.53;;;37.35;39.76;;;Baixa;Cruzamento de baixa 50/200;Venda de call com strike acima de R$ 39,76 (vol alta paga bem).
+BBDC4;2026-12-22;2026-12-22 14:46;13.98;Baixa;baixa;no suporte;alta;0.813;0.49;14.31;13.44;13.58;14.84;14.84;;;Baixa;Repique na tendência de baixa | Fundo duplo em formação | Divergência altista no IFR;Esperar a perda do suporte ou um sinal de reversão.
+AXIA3;2026-12-22;2026-12-22 14:46;48.78;Lateral;neutro;no suporte;média;0.579;1.407;48.49;47.43;47.43;48.64;49.76;;;Baixa;Fundo duplo em formação;Vol alta: venda de put abaixo de R$ 47,43. Vol baixa: compra de call ATM com alvo na resistência.
+PRIO3;2026-12-22;2026-12-22 14:46;56.67;Baixa;baixa;no suporte;média;0.619;1.929;58.24;55.28;56.9;58.22;59.5;;;Baixa;Topo duplo confirmado;Esperar a perda do suporte ou um sinal de reversão.
